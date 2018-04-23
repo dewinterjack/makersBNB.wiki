@@ -13,5 +13,5 @@ MVP:
 
 ### Place
 
-| _id | place_name | address | user_id | start_data | end_date |
-|-----|------------|---------|---------|------------|----------|
+| _id | place_name | address | start_data | end_date | user_id |
+|-----|------------|---------|------------|----------|---------|
