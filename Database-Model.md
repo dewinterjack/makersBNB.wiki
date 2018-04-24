@@ -2,20 +2,20 @@ Every model has an assigned object id: _id
 
 ### User
 
-| _id | username | email | display_name | password | places[ ] |
-|-----|----------|-------|--------------|----------|-----------|
+| _id | username | email | display_name | password |
+|-----|----------|-------|--------------|----------|
 
 
 MVP:
 
-| _id | username | places[ ] |
-|-----|----------|-----------|
+| _id | username |
+|-----|----------|
 
 ### Place
 
-| _id | place_name | address |  user_id |
-|-----|------------|---------|------------|
+| _id | place_name | address |price_per_night|
+|-----|------------|---------|---------------|
 
 ### Booking
-| _id | start_date | end_date | place_id|
-|-----| -----------|----------|---------|
+| _id | start_date | end_date |price| place_id|
+|-----| -----------|----------|-----|---------|
