@@ -13,8 +13,8 @@ MVP:
 
 ### Place
 
-| _id | place_name | address |price_per_night|
-|-----|------------|---------|---------------|
+| _id | place_name | address |price_per_night|user_id|
+|-----|------------|---------|---------------|-------|
 
 ### Booking
 | _id | start_date | end_date |price| place_id|
